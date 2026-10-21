@@ -1,0 +1,1 @@
+Fotografía del _brainstorming_ a paper
