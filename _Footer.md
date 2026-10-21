@@ -1,1 +1,1 @@
-![alt](url)FOTO_BRAINSTORMING_S3.jpg
+.
