@@ -2,7 +2,7 @@ Welcome to the tech-for-city wiki!
 
 # 🌍 **Ideació de Projectes de Sostenibilitat:<br/> Propostes de Repte**
 
-### fotografia del brainstorming
+### Fotografia del brainstorming
 <center><img src="https://github.com/Atonix297/Repte-ambiental/blob/main/FOTO_BRAINSTORMING_S3.jpg" width="300"></center>
 
 ## 🚨 **REPTE 1: [Escriu aquí el títol del primer repte]**
