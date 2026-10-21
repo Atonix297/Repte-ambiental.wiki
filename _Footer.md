@@ -1,1 +1,1 @@
-![alt](url)
+![FOTO BRAINSTORMING](Foto_brainstorming.jpg)
