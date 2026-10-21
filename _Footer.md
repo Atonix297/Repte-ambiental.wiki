@@ -1,1 +1,1 @@
-![FOTO BRAINSTORMING](Foto_brainstorming.jpg)
+![FOTO BRAINSTORMING](https://github.com/Atonix297/Repte-ambiental/blob/main/FOTO_BRAINSTORMING_S3.jpg)
